@@ -657,7 +657,10 @@ h2 {
   padding: 0 0 48px;
   font-size: 20px;
 }
-
+.governancetexto{
+  padding: 0 0 48px;
+  font-size: 20px;
+}
 
 .cardsgovernance{
   display: flex;
